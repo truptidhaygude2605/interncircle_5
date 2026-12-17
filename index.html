@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Shopping Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🛍️ Mini Shopping Store</h1>
+        <p>Shop Your Favourite Products</p>
+    </header>
+
+    <main>
+        <h2>Our Products</h2>
+        <div id="products" class="products"></div>
+
+        <section class="cart-section">
+            <h2>🛒 Shopping Cart</h2>
+            <div id="cart"></div>
+
+            <div class="summary">
+                <p>Subtotal: <span id="subtotal">₹0</span></p>
+                <p>Delivery: <span id="delivery">₹0</span></p>
+                <h3>Total: <span id="total">₹0</span></h3>
+                <button id="checkoutBtn">Checkout</button>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="checkoutDialog">
+        <h2>Order Summary</h2>
+        <div id="orderDetails"></div>
+        <p><b>This is a demo checkout. No payment is taken.</b></p>
+        <button id="closeBtn">Close</button>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>

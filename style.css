@@ -1,0 +1,145 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #26344a;
+}
+
+header {
+    background: #174a7e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.product-card .emoji {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    margin-bottom: 12px;
+}
+
+button {
+    background: #2878d0;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #174a7e;
+}
+
+.cart-section {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.quantity button {
+    padding: 6px 12px;
+    margin: 3px;
+}
+
+.remove {
+    background: #dc3545;
+}
+
+.summary {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.summary p, .summary h3 {
+    margin: 12px 0;
+}
+
+#checkoutBtn {
+    margin-top: 10px;
+}
+
+dialog {
+    margin: auto;
+    padding: 25px;
+    border: none;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,0.5);
+}
+
+#orderDetails {
+    margin: 20px 0;
+    line-height: 2;
+}
+
+@media (max-width: 750px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+}
